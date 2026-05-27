@@ -1,0 +1,11 @@
+[project]
+name = "acn-academic-chemistry-network"
+version = "7.1.0"
+description = "Academic Chemistry Network: document parsing, concept-network visualization, chemistry-inspired analysis, and AI-assisted explanation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Chris Nuomi"}]
+
+[tool.pytest.ini_options]
+python_files = ["test_*.py", "*_test.py"]

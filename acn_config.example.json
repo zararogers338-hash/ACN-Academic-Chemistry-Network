@@ -1,0 +1,19 @@
+{
+  "apl": {
+    "base_url": "https://api.openai.com/v1",
+    "api_key": "",
+    "model": "gpt-4o-mini"
+  },
+  "ollama": {
+    "base_url": "http://127.0.0.1:11434",
+    "model": "llama3.1"
+  },
+  "ui": {
+    "language": "zh",
+    "default_port": 7860
+  },
+  "analysis": {
+    "default_top_n": 30,
+    "min_concept_length": 2
+  }
+}
